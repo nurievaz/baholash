@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.6">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-28 04:11:52 "/>
+        <attribute name="created" value="VXNlcjsgREVTS1RPUC1LVjRNQkhJOyAyMDI2LTExLTI4OyAwNDowMDoxMCA7IDI3MDk="/>
+        <attribute name="edited" value="VXNlcjsgREVTS1RPUC1LVjRNQkhJOyAyMDI2LTExLTI4OyAwNDoxMTo1MiA7IDI3MTc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="fan" type="String" array="False" size=""/>
+            <declare name="ism" type="String" array="False" size=""/>
+            <declare name="ball" type="Integer" array="False" size=""/>
+            <input variable="fan"/>
+            <input variable="ism"/>
+            <input variable="ball"/>
+            <if expression="ball=9 or ball=10">
+                <then>
+                    <output expression="&quot;oquvchi a'lo baho oldi&quot;"/>
+                </then>
+                <else>
+                    <if expression="ball=8 or ball=7">
+                        <then>
+                            <output expression="&quot;oquvchi yaxshi baho oldi&quot;"/>
+                        </then>
+                        <else>
+                            <if expression="ball=6 or ball=5">
+                                <then>
+                                    <output expression="&quot;oquvchi qoniqarli baho oldi&quot;"/>
+                                </then>
+                                <else>
+                                    <if expression="ball=4">
+                                        <then>
+                                            <output expression="&quot;oquvchi qoniqarsiz baho oldi&quot;"/>
+                                        </then>
+                                        <else/>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
